@@ -1,0 +1,1 @@
+This page outlines all the hardware and components of the scoring system.
