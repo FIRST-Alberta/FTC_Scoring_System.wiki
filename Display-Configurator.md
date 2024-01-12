@@ -1,0 +1,1 @@
+This page outlines the software implemented in this repository that allows for remote configuration of displays.
