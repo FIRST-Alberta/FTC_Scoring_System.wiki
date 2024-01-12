@@ -1,0 +1,1 @@
+This page will outline the official FIRST Tech Challenge Scorekeeper software and how to configure it in this scoring system.
