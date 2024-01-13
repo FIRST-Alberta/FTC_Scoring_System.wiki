@@ -1,5 +1,6 @@
 This page will outline the design of the system.
 
+```mermaid
 mindmap
     root((Scoring System Network))
         Server
@@ -18,4 +19,4 @@ mindmap
         Laptops
             Score Keeping
             Adhoc Manual Display
-            
+```            
