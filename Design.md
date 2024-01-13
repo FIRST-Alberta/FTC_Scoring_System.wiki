@@ -1,14 +1,18 @@
 This page will outline the design of the system.
 
+Table of Contents:
+- [Network Layout](#network-layout)
+
+# Network Layout
 ```mermaid
 mindmap
-    root((Scoring System Network))
+    Scoring System Network
         Server
             FIRST Tech Challenge Scoring System
             Display Configurator
         Displays
             Audience
-            Field (1 and 2)
+            Field
             Pit
             Sponsor
             Inspection

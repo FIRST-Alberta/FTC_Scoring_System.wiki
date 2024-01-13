@@ -1,11 +1,11 @@
-# Table of Contents <!-- omit in toc -->
-- [Electronics Used](#electronics-used)
+This page outlines all the hardware and components of the scoring system.
+
+Table of Contents:
+- [Electronics](#electronics)
 - [Cables](#cables)
 - [System Case](#system-case)
 
-This page outlines all the hardware and components of the scoring system.
-
-# Electronics Used
+# Electronics
 
 <table>
 <tr>
