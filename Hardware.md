@@ -1,5 +1,7 @@
-# Table of Contents
-1. [Electronics Used](#electronics-used)
+# Table of Contents <!-- omit in toc -->
+- [Electronics Used](#electronics-used)
+- [Cables](#cables)
+- [System Case](#system-case)
 
 This page outlines all the hardware and components of the scoring system.
 
@@ -43,7 +45,6 @@ This page outlines all the hardware and components of the scoring system.
         <ul>
             <li>Case with Fan</li>
             <li>32 GB Class 10 SD Card</li>
-            <li>Dedicated 3A Power supply</li>
             <li>FullPageOS</li>
         </ul>
     </td>
@@ -51,4 +52,66 @@ This page outlines all the hardware and components of the scoring system.
     <td>3 or more</td>
 </tr>
 
+</table>
+
+# Cables
+
+<table>
+<tr>
+    <th>Cable Type</th>
+    <th>Length</th>
+    <th>Use</th>
+    <th>Quantity</th>
+</tr>
+<tr>
+    <td>RJ 45 Ethernet Cable</td>
+    <td>3 feet</td>
+    <td>Case Internal Networking</td>
+    <td>5</td>
+</tr>
+<tr>
+    <td>RJ 45 Ethernet Cable</td>
+    <td>6-50 feet assorted</td>
+    <td>External Internet in and pheripheral network hook ups</td>
+    <td>4 or more if using an external network switch</td>
+</tr>
+<tr>
+    <td>Heavy Duty C13 plug power cable</td>
+    <td>10 feet</td>
+    <td>System Case Power In</td>
+    <td>1</td>
+</tr>
+<tr>
+    <td>HDMI to Micro HDMI Cable</td>
+    <td>3 feet</td>
+    <td>For Raspberry Pi display hookups</td>
+    <td>1 for each Pi</td>
+</tr>
+<tr>
+    <td>3A USB-C Power Supply</td>
+    <td>3 feet</td>
+    <td>Raspberry Pi Power</td>
+    <td>1 for each Pi</td>
+</tr>
+<tr>
+    <td>RJ 45 Ethernet Cable</td>
+    <td>6-50 feet assorted</td>
+    <td>For External Internet in and pheripheral hook ups</td>
+    <td>4 or more if using an external network switch</td>
+</tr>
+</table>
+
+# System Case
+
+<table>
+<tr>
+    <th>Item</th>
+    <th>Use</th>
+    <th>Quantity</th>
+</tr>
+<tr>
+    <td>Pelican Case Model 1650</td>
+    <td>System Case</td>
+    <td>1</td>
+</tr>
 </table>
