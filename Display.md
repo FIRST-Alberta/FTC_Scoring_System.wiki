@@ -17,5 +17,5 @@ Table of Contents
 
 ## Server
 1. Start FTCLive
-2. Publish IP address and Event Code (Either manual entry or fetch of most event closest to current date using API)
+2. Publish IP address and Event Code (Either manual entry or fetch of event closest to current date using API)
 3. Re-configure display's on demand using the Match Control Page
